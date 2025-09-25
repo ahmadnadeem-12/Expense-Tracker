@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>💰 Advanced Expense Tracker</h1>
+
+  <div class="container">
+    <h2>💵 Set Your Budget</h2>
+    <input type="number" id="budget" placeholder="Enter total budget">
+    <button id="setBudget">Set Budget</button>
+
+    <h2>➕ Add Expense</h2>
+    <input type="text" id="title" placeholder="Expense Title">
+    <input type="number" id="amount" placeholder="Amount">
+    <input type="text" id="category" placeholder="Category (Food, Travel...)">
+    <button id="addBtn">Add Expense</button>
+
+    <h2>🏦 Save Money</h2>
+    <input type="number" id="saving" placeholder="Amount to Save">
+    <button id="saveBtn">Save</button>
+
+    <h2>📊 Summary</h2>
+    <p>Total Budget: Rs <span id="totalBudget">0</span></p>
+    <p>Total Expenses: Rs <span id="totalExpenses">0</span></p>
+    <p>Total Savings: Rs <span id="totalSavings">0</span></p>
+    <p>Remaining Balance: Rs <span id="remaining">0</span></p>
+
+    <h2>📜 Expense List</h2>
+    <ul id="list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
